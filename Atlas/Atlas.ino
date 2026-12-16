@@ -1,0 +1,9 @@
+#include <NimBLEDevice.h>
+#include <JPEGDEC.h>
+#include <PNGdec.h>
+#include <Update.h>
+#include <WiFi.h>
+#include <WebServer.h>
+#include <Preferences.h>
+#include <Adafruit_ST7735.h>
+#include "system.h"

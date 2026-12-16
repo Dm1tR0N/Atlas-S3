@@ -1,0 +1,5 @@
+buildtools/
+*.bin
+*.sha256
+*.zip
+__pycache__/
